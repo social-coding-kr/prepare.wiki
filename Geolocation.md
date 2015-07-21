@@ -22,3 +22,10 @@ OSM 관련된 자료들이 잘 정리되어있음
 * [Manually building a tile server (14.04)](https://switch2osm.org/serving-tiles/manually-building-a-tile-server-14-04/) `서버`
 * [Other Uses](https://switch2osm.org/other-uses/)
 * [Providers](https://switch2osm.org/providers/)
+
+geoJSON
+=======
+
+http://geojson.org/
+
+추가예정
