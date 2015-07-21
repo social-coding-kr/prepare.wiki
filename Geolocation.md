@@ -2,9 +2,8 @@ Leaflet
 =======
 
 * [Leaflet Tutorials](http://leafletjs.com/examples.html) `클라이언트`
-* [API Reference](http://leafletjs.com/reference.html) `클라이언트`
+* [API Reference](http://leafletjs.com/reference.html)
 * [Leaflet Plugins](http://leafletjs.com/plugins.html)
-
 * [Geolocation Part II: Building Interactive Maps with Leaflet](http://themarklee.com/2013/11/16/geolocation-part-ii-building-interactive-maps-leaflet/) `클라이언트`
 
 
