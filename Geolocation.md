@@ -15,7 +15,10 @@ SWITCH2OSM
 
 https://switch2osm.org/
 
-OSM 관련해서 정리가 제일 잘 되어있는것 같습니다
+OSM 관련된 자료들이 잘 정리되어있음
+
+#### Basic:
+* [The Basics](https://switch2osm.org/the-basics/)
 
 #### Client: 
 * [Getting started with Leaflet](https://switch2osm.org/using-tiles/getting-started-with-leaflet/)
@@ -23,3 +26,7 @@ OSM 관련해서 정리가 제일 잘 되어있는것 같습니다
 #### Server:
 * [Serving Tiles](https://switch2osm.org/serving-tiles/)
 * [Manually building a tile server (14.04)](https://switch2osm.org/serving-tiles/manually-building-a-tile-server-14-04/)
+
+#### Others:
+* [Other Uses](https://switch2osm.org/other-uses/)
+* [Providers](https://switch2osm.org/providers/)
