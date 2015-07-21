@@ -6,7 +6,7 @@
 
 참고
 ====
-1. [Markdown](Markdown)
+1. [마크다운](Markdown)
 
 연습
 ====
