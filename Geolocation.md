@@ -13,4 +13,4 @@ Leaflet
 SWITCH2OSM
 ==========
 
-* https://switch2osm.org/
+* https://switch2osm.org/ - OSM 관련해서 정리가 제일 장 되어있는듯
