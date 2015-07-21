@@ -7,8 +7,9 @@ Example
 Leaflet
 =======
 
-* http://leafletjs.com/examples.html
-
+* [Leaflet Tutorials](http://leafletjs.com/examples.html)
+* [API Reference](http://leafletjs.com/reference.html)
+* [Leaflet Plugins](http://leafletjs.com/plugins.html)
 
 SWITCH2OSM
 ==========
