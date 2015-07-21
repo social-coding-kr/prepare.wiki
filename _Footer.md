@@ -1,1 +1,1 @@
-social-codong
+소셜코딩
