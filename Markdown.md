@@ -8,3 +8,4 @@
 
 ### Github Markdown 문법
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+* [EMOJI CHEAT SHEET](http://www.emoji-cheat-sheet.com/)
