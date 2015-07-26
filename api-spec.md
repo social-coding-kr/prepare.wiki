@@ -3,8 +3,8 @@
 * url: /map/cctvs
 * method: GET
 * parameters
-1. `tileId`, ? , required
-2. `reliability`, number, required
+ 1. `tileId`, ? , required
+ 2. `reliability`, number, required
 * success response
 ```
 { status: "SUCCESS", cctvs: [ information about cctvs ] }
@@ -33,7 +33,7 @@
 * url: /cctv/{id}/comments
 * method: GET
 * parameters
-1. `page`, number, required
+ 1. `page`, number, required
 * success response
 ```
 { status: "SUCCESS", cctv: [ information about cctv ] }
@@ -49,8 +49,8 @@
 * url: /cctv/validate
 * method: GET
 * parameters
-1. `latitude`, number, required
-2. `longitude`, number, required
+ 1. `latitude`, number, required
+ 2. `longitude`, number, required
 * success response
 ```
 { status: "SUCCESS", cctvs: [ information about related cctvs ] }
