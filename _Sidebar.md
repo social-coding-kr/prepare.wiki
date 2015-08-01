@@ -4,7 +4,7 @@
 1. [서버 실행을 위한 로컬 세팅 및 실행법] (서버 실행을 위한 로컬 세팅 및 실행법)
 1. [Geolocation](Geolocation)
 1. [api spec](api spec)
-1. [cliend 개발도구 설치](cliend_install)
+1. [client 개발도구 설치](client_install)
 
 참고
 ====
