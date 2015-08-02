@@ -5,6 +5,7 @@
 1. [Geolocation](Geolocation)
 1. [api spec](api spec)
 1. [client 개발도구 설치](client_install)
+1. [client 개발도구 사용법](client_usage)
 
 참고
 ====
