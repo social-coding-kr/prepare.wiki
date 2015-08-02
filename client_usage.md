@@ -20,3 +20,15 @@ ionic build android
 `Cloud9` 자체 웹브라우저에서 실행하는 방법은 왼쪽 파일브라우저에서 myApp/www/index.html을 찾아 마우스 우클릭 후 `Preview` 실행
 
 ![](https://cloud.githubusercontent.com/assets/12421782/9024808/194ccf08-3920-11e5-829d-26d634ae24e0.png)
+
+
+실행방법2 - ionic serve
+--------
+```
+ionic serve -p 9010 --nolivereload
+```
+* 위 명령을 실행하면 개발서버의 9010 포트로 웹서비스가 실행된다
+* 크롬 브라우저로 웹서버주소에 해당 포트를 붙여서 접속하면 된다
+* http://xxx.xxx.xxx.xxx:9010/
+* 개발자별로 포트가 중복되지 않게 각자 사용할 포트를 정할것
+
