@@ -46,7 +46,7 @@ export ANDROID_HOME=/usr/local/android-sdk-linux
 export PATH=${PATH}:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools
 ```
 
----------------------------
+
 android sdk update
 ---------------------------
 
@@ -67,7 +67,7 @@ sudo apt-get install lib32stdc++6 lib32z1 lib32z1-dev
 http://stackoverflow.com/questions/24158727/android-sdk-aapt-error-libstdc-so-6-cannot-open-shared-object-file
 
 
-태스트 cordova
+빌드 테스트 cordova
 --------
 
 아래가 성공하면 완료
@@ -79,11 +79,14 @@ cordova platform add android
 cordova build android
 ```
 
-테스트 ionic
+빌드 테스트 ionic
 -----------
 
 ```
-
+ionic start myApp sidemenu
+cd myApp
+ionic platform add android
+ionic build android
 ```
 
 ----------------------------------------------
