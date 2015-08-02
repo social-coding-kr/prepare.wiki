@@ -35,5 +35,5 @@ ionic serve -p 9010 --nolivereload
 * http://xxx.xxx.xxx.xxx:9010/
 * 개발자별로 포트가 중복되지 않게 각자 사용할 포트를 정할것
 * 크롬 브라우저를 이용해서 디버깅을 할 수 있다
-
-![크롬 브라우저에서 myApp로그인 이벤트에 breakpoint를 설정한 화면](https://cloud.githubusercontent.com/assets/12421782/9024856/82c3de52-3922-11e5-9df0-ef12d183c091.png)
+* 아래는 크롬 브라우저에서 myApp 로그인 화면이 오픈되는 이벤트에 breakpoint를 설정하고 실행한 화면
+![](https://cloud.githubusercontent.com/assets/12421782/9024856/82c3de52-3922-11e5-9df0-ef12d183c091.png)
