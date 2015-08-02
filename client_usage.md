@@ -17,9 +17,10 @@ ionic build android
 
 실행방법1 - Cloud9 Preview
 --------
-`Cloud9` 자체 웹브라우저에서 실행하는 방법은 왼쪽 파일브라우저에서 myApp/www/index.html을 찾아 마우스 우클릭 후 `Preview` 실행
+* `Cloud9` 자체 웹브라우저에서 실행하는 방법은 왼쪽 파일브라우저에서 myApp/www/index.html을 찾아 마우스 우클릭 후 `Preview` 실행
+* `Cloud9`으로 디비깅하는 방법을 아직 찾지 못했으므로 디버깅이 필요할때는 아래 `실행방법2` 추천
+* ![](https://cloud.githubusercontent.com/assets/12421782/9024808/194ccf08-3920-11e5-829d-26d634ae24e0.png)
 
-![](https://cloud.githubusercontent.com/assets/12421782/9024808/194ccf08-3920-11e5-829d-26d634ae24e0.png)
 
 
 실행방법2 - ionic serve
