@@ -46,6 +46,13 @@ ionic build android
 --------
 ![](https://cloud.githubusercontent.com/assets/13172195/9033697/8549e756-3a04-11e5-8160-4ac92e21b5a2.PNG)
 
+주의사항
+--------
+```
+document.addEventListener("deviceready", onDeviceReady, false);
+```
+위 코드에서 보면 알 수 있듯이 device가 준비된 상태에서 실행해야한다. 웹에서 실행하면 결과가 나오지 않는다. device가 전역변수로 선언되어있음에도 불구하고 웹에서 실행하면 에러가 나는데 vm이나 휴대폰에 앱을 설치해서 실행시켜보면 정상작동 됨을 확인 할 수 있다.
+
 추후 할 일
 --------
 이제 카메라 기능을 구현해보면 된다.
