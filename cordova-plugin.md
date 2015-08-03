@@ -10,10 +10,38 @@
 순서
 --------
 1. 새로운 cordova 프로젝트를 만든다.
-    ionic start myApp blank
+```
+ionic start myApp blank
+```
 
-2. 
-    cordova plugin add cordova-plugin-device
+1. 
+```
+cordova plugin add cordova-plugin-device
+```
 터미널에 위 명령을 입력하여 device api를 받는다.
 
-3. 
+1. 설치가 다 되었으면 myApp/www/index.html 파일의 head 태그에 다음 JS 코드를 추가한다.
+```
+<script type="text/javascript" charset="utf-8">
+    // Wait for device API libraries to load
+    document.addEventListener("deviceready", onDeviceReady, false);
+    // device APIs are available
+    function onDeviceReady() {
+        var element = document.getElementById('deviceProperties');
+        element.innerHTML = 'Device Name: '     + device.name     + '<br />' +
+                            'Device Cordova: '  + device.cordova  + '<br />' +
+                            'Device Platform: ' + device.platform + '<br />' +
+                            'Device UUID: '     + device.uuid     + '<br />' +
+                            'Device Model: '    + device.model    + '<br />' +
+                            'Device Version: '  + device.version  + '<br />';
+    } 
+</script>
+``` 
+
+1. 저장한 후
+```
+ionic build android
+```
+를 터미널에 입력하여 빌드한 후 핸드폰에서 실행시켜본다.
+
+1. 결과
