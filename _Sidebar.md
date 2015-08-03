@@ -17,3 +17,4 @@
 1. [test](test_page)
 1. [개발준비2_test](개발준비2)
 1. [AsciiDoc 연습](AsciiDocTest)
+1. [plugin 설치 및 실행](plugin)
