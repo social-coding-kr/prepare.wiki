@@ -44,5 +44,5 @@ ionic build android
 
 결과
 --------
-![](https://cloud.githubusercontent.com/assets/13172195/9033657/2752cd7a-3a04-11e5-8f47-d9e95438e370.png)
+![]()
 
