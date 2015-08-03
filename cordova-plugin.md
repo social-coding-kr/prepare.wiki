@@ -14,11 +14,10 @@
 ionic start myApp blank
 ```
 
-* 
+* 터미널에 아래 명령을 입력하여 device api를 받는다.
 ```
 cordova plugin add cordova-plugin-device
 ```
-터미널에 위 명령을 입력하여 device api를 받는다.
 
 * 설치가 다 되었으면 myApp/www/index.html 파일의 head 태그에 다음 JS 코드를 추가한다.
 ```
@@ -38,10 +37,12 @@ cordova plugin add cordova-plugin-device
 </script>
 ``` 
 
-* 저장한 후
+* 저장한 후 아래를 터미널에 입력하여 빌드한 후 핸드폰에서 실행시켜본다.
 ```
 ionic build android
 ```
-를 터미널에 입력하여 빌드한 후 핸드폰에서 실행시켜본다.
 
-* 결과
+결과
+--------
+
+
