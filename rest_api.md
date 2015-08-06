@@ -6,7 +6,7 @@ REST API 관련 자료
 
 [HTTP](https://ko.wikipedia.org/wiki/HTTP)
 
-[JSON](http://json.org/json-ko.html)
+[JSON](https://ko.wikipedia.org/wiki/JSON)
 
 
 REST API - Blog
