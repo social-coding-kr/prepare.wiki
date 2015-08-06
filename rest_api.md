@@ -20,3 +20,8 @@ Slide Share
 [Restful API guide](http://www.slideshare.net/benjaminbkim9/restful-apiguide)
 
 [REST API 디자인 개요](http://www.slideshare.net/nexusz99/rest-api-48600643)
+
+Test
+----
+
+[HTTP requests 만들고 테스트하는 구글 확장 프로그램(Advanced REST client)](http://wagunblog.com/wp/?p=1724)
