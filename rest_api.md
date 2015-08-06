@@ -1,13 +1,22 @@
-REST API
-========
+REST API 관련 자료
+=================
 
 Blog
 ----
 
 [REST API의 이해와 설계-#1 개념 소개](http://bcho.tistory.com/953)
+
+[REST API 이해와 설계 - #2 API 설계 가이드](http://bcho.tistory.com/954)
+
 [REST API의 이해와 설계-#3 API 보안](http://bcho.tistory.com/955)
+
 [REST API 디자인 가이드](http://bcho.tistory.com/914)
 
 Slide Share
 -----------
+
+[RPC에서 REST까지 간단한 개념소개](http://www.slideshare.net/WonchangSong1/rpc-restsimpleintro)
+
 [Restful API guide](http://www.slideshare.net/benjaminbkim9/restful-apiguide)
+
+[REST API 디자인 개요](http://www.slideshare.net/nexusz99/rest-api-48600643)
