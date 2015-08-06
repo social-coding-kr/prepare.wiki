@@ -10,3 +10,5 @@ Ionic
 [ngCordova](http://ngcordova.com/)
 
 [ngCordova Plugins](http://ngcordova.com/docs/plugins/)
+
+[Ionic Creator](https://creator.ionic.io/)
