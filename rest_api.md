@@ -4,6 +4,8 @@ REST API 관련 자료
 Blog
 ----
 
+[HTTP](https://ko.wikipedia.org/wiki/HTTP)
+
 [REST API의 이해와 설계-#1 개념 소개](http://bcho.tistory.com/953)
 
 [REST API 이해와 설계 - #2 API 설계 가이드](http://bcho.tistory.com/954)
