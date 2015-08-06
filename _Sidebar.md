@@ -8,6 +8,7 @@
 1. [client 개발도구 사용법](client_usage)
 1. [cordova-plugin 설치 및 실행](cordova-plugin)
 1. [REST API](rest_api)
+1. [AngularJS](angularjs)
 
 참고
 ====
