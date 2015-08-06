@@ -1,10 +1,17 @@
 REST API 관련 자료
 =================
 
-Blog
+참고
 ----
 
 [HTTP](https://ko.wikipedia.org/wiki/HTTP)
+
+[JSON](http://json.org/json-ko.html)
+
+
+REST API - Blog
+------------
+
 
 [REST API의 이해와 설계-#1 개념 소개](http://bcho.tistory.com/953)
 
@@ -14,7 +21,7 @@ Blog
 
 [REST API 디자인 가이드](http://bcho.tistory.com/914)
 
-Slide Share
+REST API - Slide Share
 -----------
 
 [RPC에서 REST까지 간단한 개념소개](http://www.slideshare.net/WonchangSong1/rpc-restsimpleintro)
