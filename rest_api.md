@@ -4,7 +4,7 @@ REST API 관련 자료
 참고
 ----
 
-[HTTP](https://ko.wikipedia.org/wiki/HTTP)
+[HTTP](https://ko.wikipedia.org/wiki/HTTP) :star: 
 
 [JSON](https://ko.wikipedia.org/wiki/JSON)
 
@@ -21,14 +21,16 @@ REST API - Blog
 
 [REST API 디자인 가이드](http://bcho.tistory.com/914)
 
+
 REST API - Slide Share
 -----------
 
-[RPC에서 REST까지 간단한 개념소개](http://www.slideshare.net/WonchangSong1/rpc-restsimpleintro)
+[RPC에서 REST까지 간단한 개념소개](http://www.slideshare.net/WonchangSong1/rpc-restsimpleintro) :star: 
 
 [Restful API guide](http://www.slideshare.net/benjaminbkim9/restful-apiguide)
 
 [REST API 디자인 개요](http://www.slideshare.net/nexusz99/rest-api-48600643)
+
 
 Test
 ----
