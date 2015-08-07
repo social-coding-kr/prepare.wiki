@@ -4,7 +4,7 @@ REST API 관련 자료
 참고
 ----
 
-[HTTP](https://ko.wikipedia.org/wiki/HTTP) :star: 
+[HTTP](https://ko.wikipedia.org/wiki/HTTP) :eyes: 
 
 [JSON](https://ko.wikipedia.org/wiki/JSON)
 
@@ -26,7 +26,7 @@ REST API - Blog
 REST API - Slide Share
 -----------
 
-[RPC에서 REST까지 간단한 개념소개](http://www.slideshare.net/WonchangSong1/rpc-restsimpleintro) :star: 
+[RPC에서 REST까지 간단한 개념소개](http://www.slideshare.net/WonchangSong1/rpc-restsimpleintro) :eyes: 
 
 [Restful API guide](http://www.slideshare.net/benjaminbkim9/restful-apiguide)
 
