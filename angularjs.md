@@ -1,7 +1,7 @@
 AngularJS
 ==========
 
-[CodeSchool](http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro)
+[CodeSchool](http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro) :star: 
 
 [W3Schools](http://www.w3schools.com/angular/angular_intro.asp)
 
