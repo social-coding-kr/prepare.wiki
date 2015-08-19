@@ -16,3 +16,5 @@ Ionic
 [Ionic toturial for building a release.apk](http://forum.ionicframework.com/t/ionic-toturial-for-building-a-release-apk/15758)
 
 [CodePen - Ionic](http://codepen.io/ionic/)
+
+[Ionic 기반 하이브리드 앱에서 proxy를 사용하여 CORS 문제 해결하기](http://blog.saltfactory.net/ionic/solve-cross-domain-problem-via-ionic-proxy.html)
