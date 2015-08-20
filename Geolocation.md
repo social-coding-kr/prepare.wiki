@@ -8,6 +8,7 @@ http://leafletjs.com/
 * [Leaflet Plugins](http://leafletjs.com/plugins.html)
 * [Geolocation Part II: Building Interactive Maps with Leaflet](http://themarklee.com/2013/11/16/geolocation-part-ii-building-interactive-maps-leaflet/) `클라이언트` `서버` - Leaflet 예제와 설명
 * [Leaflet - Just a map](http://harrywood.co.uk/maps/examples/leaflet/1-just-map.view.html) `클라이언트` - Leaflet을 웹상에서 바로 테스트해볼 수 있는 사이트
+* [Leaflet 성능문제](http://jsperf.com/leaflet-svg-vs-canvas/3)
 
 SWITCH2OSM
 ==========
