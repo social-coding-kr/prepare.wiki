@@ -10,6 +10,7 @@ http://leafletjs.com/
 * [Leaflet - Just a map](http://harrywood.co.uk/maps/examples/leaflet/1-just-map.view.html) `클라이언트` - Leaflet을 웹상에서 바로 테스트해볼 수 있는 사이트
 * [Leaflet 성능문제](http://jsperf.com/leaflet-svg-vs-canvas/3)
 * [Leaflet.KoreanTmsProviders](https://github.com/tontita/Leaflet.KoreanTmsProviders) - for Naver, Daum, VWorld
+* [TileLayer.Cordova](https://github.com/gregallensworth/L.TileLayer.Cordova) - cordova 관련, 내용검토 필요
 
 SWITCH2OSM
 ==========
