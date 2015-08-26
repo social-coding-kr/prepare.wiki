@@ -52,7 +52,7 @@
       "purpose":"UNKNOWN",
       "source":"BOROUGH"
    },
-   "comment":{
+   "comments":{
       "nextCommentId":13,
       "comments":[
          {
@@ -84,11 +84,30 @@
 * url: /cctv/{id}/comments
 * method: GET
 * parameters
- * from
- *
+ * fromCommentId: number, required
+ * size: number, optional(default = 5)
 * success response
 ```
-{ status: "SUCCESS", cctv: [ information about cctv ] }
+{
+   "comments":{
+      "nextCommentId":11,
+      "comments":[
+         {
+            "commentId":13,
+            "userId":"a",
+            "contents":"13",
+            "createdAt":1438614605000
+         },
+         {
+            "commentId":12,
+            "userId":"a",
+            "contents":"12",
+            "createdAt":1438614605000
+         }
+      ]
+   },
+   "status":"SUCCESS"
+}
 ```
 * fail response
 ```
