@@ -86,7 +86,8 @@
 * parameters
  * fromCommentId: number, required
  * size: number, optional(default = 5)
-* success response
+* success response example
+ * userId 관련 부분은 변경될 수 있음
 ```
 {
    "comments":{
@@ -126,6 +127,7 @@
  * contents: string, required
  * size: number, optional
 * success response example
+ * userId 관련 부분은 변경될 수 있음
 ```
 {
    "comments":{
@@ -158,7 +160,7 @@
 ```
 
 
-# CCTV 등록
+# CCTV 등록/삭제
 ## CCTV 등록
 * url: /cctv
 * method: POST
@@ -175,6 +177,27 @@
 {
    "status":"SUCCESS",
    "cctvId":2
+}
+```
+* fail response example
+```
+{
+   "status":"FAILURE",
+   "errorCode":400,
+   "errorMessage":"error message"
+}
+```
+
+## CCTV 삭제
+* url: /cctv/{id}
+* method: DELETE
+* parameters
+ * userId: string, required, 삭제를 요청한 user의 userId
+ * commentId: number, required
+* success response example
+```
+{
+   "status":"SUCCESS"
 }
 ```
 * fail response example
