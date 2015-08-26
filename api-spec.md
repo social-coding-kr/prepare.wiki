@@ -159,8 +159,29 @@
 }
 ```
 
+## CCTV comment 삭제
+* url: /cctv/{id}/comment
+* method: DELETE
+* parameters
+ * userId: string, required, 삭제를 요청한 user의 userId
+ * commentId: number, required
+* success response example
+```
+{
+   "status":"SUCCESS"
+}
+```
+* fail response example
+```
+{
+   "status":"FAILURE",
+   "errorCode":400,
+   "errorMessage":"error message"
+}
+```
 
-# CCTV 등록/삭제
+
+# CCTV 등록
 ## CCTV 등록
 * url: /cctv
 * method: POST
@@ -177,27 +198,6 @@
 {
    "status":"SUCCESS",
    "cctvId":2
-}
-```
-* fail response example
-```
-{
-   "status":"FAILURE",
-   "errorCode":400,
-   "errorMessage":"error message"
-}
-```
-
-## CCTV 삭제
-* url: /cctv/{id}
-* method: DELETE
-* parameters
- * userId: string, required, 삭제를 요청한 user의 userId
- * commentId: number, required
-* success response example
-```
-{
-   "status":"SUCCESS"
 }
 ```
 * fail response example
