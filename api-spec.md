@@ -3,15 +3,31 @@
 * url: /map/cctvs
 * method: GET
 * parameters
- 1. `tileId`, ? , required
- 2. `reliability`, number, required
-* success response
+* success response example
 ```
-{ status: "SUCCESS", cctvs: [ information about cctvs ] }
+{
+   "cctvs":[
+      {
+         "cctvId":10,
+         "latitude":37.4812,
+         "longitude":126.952514,
+      },
+      {
+         "cctvId":11,
+         "latitude":37.478216,
+         "longitude":126.951527,
+      }
+   ],
+   "status":"SUCCESS"
+}
 ```
-* fail response
+* fail response example
 ```
-{ status: "FAIL", errorCode: "error code", errorMessage: "error message" }
+{
+   "status":"FAILURE",
+   "errorCode":400,
+   "errorMessage":"error message"
+}
 ```
 
 
