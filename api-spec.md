@@ -40,6 +40,7 @@
 * method: GET
 * parameters: 없음(위 {id} 부분에  CCTV ID 입력)
 * success response example
+ * userId 관련 부분은 변경될 수 있음
 ```
 {
    "status":"SUCCESS",
@@ -52,7 +53,7 @@
       "source":"BOROUGH"
    },
    "comment":{
-      "nextRequestCommentId":10,
+      "nextCommentId":13,
       "comments":[
          {
             "commentId":15,
@@ -65,30 +66,12 @@
             "userId":"jokie",
             "contents":"hello world",
             "createdAt":1438878252000
-         },
-         {
-            "commentId":13,
-            "userId":"a",
-            "contents":"13",
-            "createdAt":1438614605000
-         },
-         {
-            "commentId":12,
-            "userId":"a",
-            "contents":"12",
-            "createdAt":1438614605000
-         },
-         {
-            "commentId":11,
-            "userId":"a",
-            "contents":"11",
-            "createdAt":1438614605000
          }
       ]
    }
 }
 ```
-* fail response
+* fail response example
 ```
 {
    "status":"FAILURE",
@@ -101,7 +84,8 @@
 * url: /cctv/{id}/comments
 * method: GET
 * parameters
- 1. `page`, number, required
+ * from
+ *
 * success response
 ```
 { status: "SUCCESS", cctv: [ information about cctv ] }
@@ -117,15 +101,23 @@
 
 
 # CCTV 등록
-## CCTV validation 데이터 요청
-* url: /cctv/validate
-* method: GET
+## CCTV 등록
+* url: /cctv
+* method: POST
+ * enctype: multipart/form-data 로 할것
 * parameters
- 1. `latitude`, number, required
- 2. `longitude`, number, required
-* success response
+ * latitude: number, required
+ * longitude: number, required
+ * purpose: string, required
+ * cctvImage: file, required
+ * noticeImage: file, optional
+ * userId: string, required
+* success response example
 ```
-{ status: "SUCCESS", cctvs: [ information about related cctvs ] }
+{
+   "status":"SUCCESS",
+   "cctvId":2
+}
 ```
 * fail response
 ```
