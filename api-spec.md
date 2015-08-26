@@ -3,6 +3,9 @@
 * url: /map/cctvs
 * method: GET
 * parameters
+ * latitude(required)
+ * longitude(required)
+ * radius(required)
 * success response example
 ```
 {
@@ -42,7 +45,11 @@
 ```
 * fail response
 ```
-{ status: "FAIL", errorCode: "error code", errorMessage: "error message" }
+{
+   "status":"FAILURE",
+   "errorCode":400,
+   "errorMessage":"error message"
+}
 ```
 
 ## CCTV comment 가져오기
@@ -56,7 +63,11 @@
 ```
 * fail response
 ```
-{ status: "FAIL", errorCode: "error code", errorMessage: "error message" }
+{
+   "status":"FAILURE",
+   "errorCode":400,
+   "errorMessage":"error message"
+}
 ```
 
 
@@ -73,5 +84,9 @@
 ```
 * fail response
 ```
-{ status: "FAIL", errorCode: "error code", errorMessage: "error message" }
+{
+   "status":"FAILURE",
+   "errorCode":400,
+   "errorMessage":"error message"
+}
 ```
