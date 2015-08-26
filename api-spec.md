@@ -118,6 +118,20 @@
 }
 ```
 
+## CCTV 코멘트 등록
+* url: /cctv/{id}/comment
+* method: POST
+* parameters
+ * userId: string, required
+ * contents: string, required
+ * size: number, optional
+* success response example
+```
+```
+* fail response example
+```
+```
+
 
 # CCTV 등록
 ## CCTV 등록
