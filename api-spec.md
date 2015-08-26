@@ -127,9 +127,34 @@
  * size: number, optional
 * success response example
 ```
+{
+   "comments":{
+      "nextCommentId":11,
+      "comments":[
+         {
+            "commentId":13,
+            "userId":"a",
+            "contents":"13",
+            "createdAt":1438614605000
+         },
+         {
+            "commentId":12,
+            "userId":"a",
+            "contents":"12",
+            "createdAt":1438614605000
+         }
+      ]
+   },
+   "status":"SUCCESS"
+}
 ```
 * fail response example
 ```
+{
+   "status":"FAILURE",
+   "errorCode":400,
+   "errorMessage":"error message"
+}
 ```
 
 
@@ -152,7 +177,7 @@
    "cctvId":2
 }
 ```
-* fail response
+* fail response example
 ```
 {
    "status":"FAILURE",
