@@ -159,7 +159,7 @@
 }
 ```
 
-## CCTV comment 삭제
+## CCTV 코멘트 삭제
 * url: /cctv/{id}/comment
 * method: DELETE
 * parameters
