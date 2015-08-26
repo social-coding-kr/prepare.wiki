@@ -2,10 +2,10 @@
 ## map상의 CCTV 정보 가져오기
 * url: /map/cctvs
 * method: GET
-* parameters
- * latitude(required)
- * longitude(required)
- * radius(required)
+* parameters(논의되지 않음, 임의로 적음)
+ * latitude: number, required
+ * longitude: number, required
+ * radius: number, required
 * success response example
 ```
 {
@@ -39,9 +39,54 @@
 * url: /cctv/{id}
 * method: GET
 * parameters: 없음(위 {id} 부분에  CCTV ID 입력)
-* success response
+* success response example
 ```
-{ status: "SUCCESS", cctv: [ information about cctv ], comments: [ information about comments ] }
+{
+   "status":"SUCCESS",
+   "cctv":{
+      "cctvId":1,
+      "address":"adsf",
+      "cctvImage":"http://noimage",
+      "noticeImage":"http://image",
+      "purpose":"UNKNOWN",
+      "source":"BOROUGH"
+   },
+   "comment":{
+      "nextRequestCommentId":10,
+      "comments":[
+         {
+            "commentId":15,
+            "userId":"jokie",
+            "contents":"hello world2",
+            "createdAt":1438878279000
+         },
+         {
+            "commentId":14,
+            "userId":"jokie",
+            "contents":"hello world",
+            "createdAt":1438878252000
+         },
+         {
+            "commentId":13,
+            "userId":"a",
+            "contents":"13",
+            "createdAt":1438614605000
+         },
+         {
+            "commentId":12,
+            "userId":"a",
+            "contents":"12",
+            "createdAt":1438614605000
+         },
+         {
+            "commentId":11,
+            "userId":"a",
+            "contents":"11",
+            "createdAt":1438614605000
+         }
+      ]
+   }
+}
 ```
 * fail response
 ```
