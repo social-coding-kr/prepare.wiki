@@ -3,9 +3,10 @@
 * url: /map/cctvs
 * method: GET
 * parameters(논의되지 않음, 임의로 적음)
- * latitude: number, required
- * longitude: number, required
- * radius: number, required
+ * northEastLatitude
+ * northEastLongitude
+ * southWestLatitude
+ * southWestLongitude
 * success response example
 ```
 {
