@@ -15,6 +15,7 @@
          "cctvId":10,
          "latitude":37.4812,
          "longitude":126.952514,
+         "purpose" : "UNKNOWN"
       },
       {
          "cctvId":11,
