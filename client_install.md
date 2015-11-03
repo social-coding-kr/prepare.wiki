@@ -1,7 +1,46 @@
-클라이언트 개발도구 설치 (Android)
+클라이언트 개발도구 설치 
 ============
 
 설치할것 정리(나중을 위해)
+
+
+IOS
+=========
+
+node.js 설치
+----------------
+
+0.12.7 버전을 설치해야 한다
+
+https://nodejs.org/dist/v0.12.7/node-v0.12.7.pkg
+
+위 파일을 다운로드 받아서 설치한다
+
+cordova/ionic 설치
+------------------
+
+```
+npm install -g cordova
+npm install -g ionic
+npm install -g ios-sim
+npm install -g ios-deploy
+```
+
+테스트 ionic
+-----------
+
+```
+ionic start myApp sidemenu
+cd myApp
+ionic platform add ios
+ionic emulate ios
+```
+
+
+
+
+Android
+=========
 
 Ubuntu 14.04 기준
 
@@ -14,7 +53,7 @@ sudo apt-get install nodejs node nodejs-legacy npm
 ```
 
 
-cordova 설치
+cordova/ionic 설치
 ------------------
 
 ```
